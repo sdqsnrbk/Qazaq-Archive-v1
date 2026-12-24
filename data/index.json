@@ -1,0 +1,10 @@
+[
+  {
+    "id": "sample-qantar-001",
+    "category_id": "qantar-2022",
+    "full_name": "Sample record 001",
+    "headline": "Fictional example for testing the archive",
+    "date": "2022-01-05",
+    "location": "Almaty"
+  }
+]

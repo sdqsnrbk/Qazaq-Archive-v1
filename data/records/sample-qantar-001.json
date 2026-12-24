@@ -1,0 +1,12 @@
+{
+  "id": "sample-qantar-001",
+  "category_id": "qantar-2022",
+  "full_name": "Sample record 001",
+  "headline": "Fictional example for testing the archive",
+  "date": "2022-01-05",
+  "location": "Almaty",
+  "summary": "This entry illustrates the record format. It does not describe a real person or incident. The date and location are illustrative.\n\nReplace this example with a documented account and attach relevant sources before publication.",
+  "videos": [],
+  "photos": [],
+  "articles": []
+}
