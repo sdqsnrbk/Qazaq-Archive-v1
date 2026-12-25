@@ -1,0 +1,37 @@
+{
+  "id": "erbayan-mukhtar-2023",
+  "category_id": "army",
+  "full_name": "Ербаян Мұхтар",
+  "headline": "Almaty National Guard conscript suffers severe brain injury and later dies",
+  "date": "2023-12-04",
+  "location": "National Guard military unit 5571, Almaty, Kazakhstan",
+  "summary": "Erbayan Mukhtar suffered a severe brain injury during compulsory military service. Military authorities attributed the injury to a fall in a restroom, while his family alleged that he had been beaten. He died on June 23, 2026, following prolonged medical complications. The Interior Ministry confirmed in July 2026 that the investigation into his injuries was continuing.",
+  "videos": [],
+  "photos": [],
+  "articles": [
+    {
+      "title": "Алматыда әскери бөлімде \"жұмбақ жағдайда жарақаттанып\" төрт ай комада жатқан сарбаз оянды",
+      "publisher": "Азаттық",
+      "url": "https://www.azattyq.org/a/32930477.html",
+      "date": "2024-05-02"
+    },
+    {
+      "title": "Письменное обращение заместителя Главнокомандующего Нацгвардии генерала Умбетова К.",
+      "publisher": "Казахстанская правда",
+      "url": "https://kazpravda.kz/n/pismennoe-obrashchenie-zamestitelya-glavnokomanduyushchego-natsgvardii-generala-umbetova-k/",
+      "date": "2024-08-23"
+    },
+    {
+      "title": "В Минздраве назвали официальную причину смерти Ербаяна Мухтара",
+      "publisher": "Informburo.kz",
+      "url": "https://informburo.kz/novosti/v-minzdrave-nazvali-oficialnuiu-pricinu-smerti-erbaiana-muxtara",
+      "date": "2026-06-24"
+    },
+    {
+      "title": "МВД отказалось раскрывать детали дела Ербаяна Мухтара",
+      "publisher": "Ulysmedia.kz",
+      "url": "https://ulysmedia.kz/news/76307-mvd-otkazalos-raskryvat-detali-dela-erbaiana-mukhtara/",
+      "date": "2026-07-02"
+    }
+  ]
+}

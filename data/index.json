@@ -8,6 +8,46 @@
     "location": "Aktau."
   },
   {
+    "id": "kazbek-ospanov-2026",
+    "category_id": "army",
+    "full_name": "Казбек Оспанов",
+    "headline": "Two commanders referred for trial after conscript dies on guard duty in East Kazakhstan",
+    "date": "2026-01-23",
+    "location": "Ust-Kamenogorsk garrison, East Kazakhstan Region, Kazakhstan"
+  },
+  {
+    "id": "yerkebulan-sagyndyk-2025",
+    "category_id": "army",
+    "full_name": "Еркебұлан Сағындық",
+    "headline": "Border post commander convicted of negligence following conscript's death at Ustyurt",
+    "date": "2025-10-07",
+    "location": "Ustyurt border post, Karakiya District, Mangystau Region, Kazakhstan"
+  },
+  {
+    "id": "dinmukhamed-shynarbek-2025",
+    "category_id": "army",
+    "full_name": "Дінмұхамед Шынарбек",
+    "headline": "Family questions official account of conscript's death at Matybulak military unit",
+    "date": "2025-09-17",
+    "location": "Military unit 01098, Matybulak, Gvardeysky garrison, Almaty Region, Kazakhstan"
+  },
+  {
+    "id": "dastan-kurmanbek-2025",
+    "category_id": "army",
+    "full_name": "Дастан Құрманбек",
+    "headline": "Conscript dies following a shooting during military training in Saryozek",
+    "date": "2025-01-14",
+    "location": "Saryozek garrison training ground, Kerbulak District, Jetisu Region, Kazakhstan"
+  },
+  {
+    "id": "zhenis-akhmetzhan-2024",
+    "category_id": "army",
+    "full_name": "Женис Ахметжан",
+    "headline": "Family challenges official account of conscript's death in Priozersk",
+    "date": "2024-10-14",
+    "location": "Military unit 06708, Priozersk, Karaganda Region, Kazakhstan"
+  },
+  {
     "id": "marat-barkulov-2024",
     "category_id": "army",
     "full_name": "Марат Баркулов",
@@ -16,12 +56,44 @@
     "location": "Oimasha military training ground, Mangystau Region, Kazakhstan"
   },
   {
+    "id": "nurzhigit-abdilpatta-2024",
+    "category_id": "army",
+    "full_name": "Нұржігіт Әбділпатта",
+    "headline": "Conscript struck by sergeant in Otar later hospitalized in a coma",
+    "date": "2024-06-06",
+    "location": "Military unit 30212, Otar village, Korday District, Zhambyl Region, Kazakhstan"
+  },
+  {
     "id": "dosymzhan-salimzhan-2024",
     "category_id": "army",
     "full_name": "Досымжан Салимжан",
     "headline": "Saryozek conscript dies in military hospital; commanding officer sentenced to seven years",
     "date": "2024-05-13",
     "location": "Military hospital, Almaty, Kazakhstan; military unit 29108, Saryozek, Zhetysu Region"
+  },
+  {
+    "id": "amir-baiturganov-2023",
+    "category_id": "army",
+    "full_name": "Амир Байтурганов",
+    "headline": "Conscript dies in Zharkent amid disagreement over diagnosis and medical care",
+    "date": "2023-12-21",
+    "location": "Zharkent, Zhetysu Region, Kazakhstan, military unit 74621"
+  },
+  {
+    "id": "erbayan-mukhtar-2023",
+    "category_id": "army",
+    "full_name": "Ербаян Мұхтар",
+    "headline": "Almaty National Guard conscript suffers severe brain injury and later dies",
+    "date": "2023-12-04",
+    "location": "National Guard military unit 5571, Almaty, Kazakhstan"
+  },
+  {
+    "id": "kaisar-sultanov-2023",
+    "category_id": "army",
+    "full_name": "Кайсар Султанов",
+    "headline": "National Guard conscript dies on guard duty in Astana",
+    "date": "2023-10-09",
+    "location": "National Guard military unit 6636, Astana, Kazakhstan"
   },
   {
     "id": "sample-qantar-001",
