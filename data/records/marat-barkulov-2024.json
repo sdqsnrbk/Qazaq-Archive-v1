@@ -1,0 +1,31 @@
+{
+  "id": "marat-barkulov-2024",
+  "category_id": "army",
+  "full_name": "Марат Баркулов",
+  "headline": "Conscript fatally shot at Oimasha training ground; officer's murder conviction upheld",
+  "date": "2024-09-07",
+  "location": "Oimasha military training ground, Mangystau Region, Kazakhstan",
+  "summary": "Conscript Marat Barkulov was fatally shot by Lieutenant Damir Dosov during military exercises at the Oimasha training ground. Barkulov died on the way to hospital. On January 24, 2025, a military court sentenced Dosov to 13 years in prison for murder and stripped him of his military rank. An appellate court upheld the sentence in February 2025. On January 27, 2026, the criminal cassation court rejected Dosov's challenge and left the judgment unchanged.",
+  "videos": [],
+  "photos": [],
+  "articles": [
+    {
+      "title": "Kazakhstan: Military Court Upholds 13-Year Sentence for Lieutenant Who Killed Conscript",
+      "publisher": "Orda English",
+      "url": "https://en.orda.kz/kazakhstan-military-court-upholds-13-year-sentence-for-lieutenant-who-killed-conscript-5257/",
+      "date": "2025-02-27"
+    },
+    {
+      "title": "Осужденный за убийство солдата Марата Баркулова подал кассационную жалобу",
+      "publisher": "Курсив",
+      "url": "https://kz.kursiv.media/2025-10-29/lngr-dosov-cassation-appeal/",
+      "date": "2025-10-29"
+    },
+    {
+      "title": "Убийство солдата Баркулова: кассационный суд вынес решение",
+      "publisher": "Ulysmedia.kz",
+      "url": "https://ulysmedia.kz/news/66918-ubiistvo-soldata-barkulova-kassatsionnyi-sud-vynes-reshenie/",
+      "date": "2026-01-27"
+    }
+  ]
+}
