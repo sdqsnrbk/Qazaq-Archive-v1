@@ -96,11 +96,43 @@
     "location": "National Guard military unit 6636, Astana, Kazakhstan"
   },
   {
+    "id": "zhasulan-anafiyev-2022",
+    "category_id": "qantar-2022",
+    "full_name": "Жасұлан Анафияев",
+    "headline": "Almaty detainee died following torture during the January crackdown",
+    "date": "2022-01-09",
+    "location": "Almaty Police Department temporary detention facility, Almaty, Kazakhstan"
+  },
+  {
+    "id": "vikram-ruzakhunov-2022",
+    "category_id": "qantar-2022",
+    "full_name": "Викрам Рузахунов",
+    "headline": "Kyrgyz jazz musician detained and subjected to torture during January unrest",
+    "date": "2022-01-07",
+    "location": "Almaty–Bishkek highway checkpoint and Koshmambet special detention facility, Karasai District, Almaty Region, Kazakhstan"
+  },
+  {
     "id": "sample-qantar-001",
     "category_id": "qantar-2022",
     "full_name": "Sample record 001",
     "headline": "Fictional example for testing the archive",
     "date": "2022-01-05",
     "location": "Almaty"
+  },
+  {
+    "id": "atabergen-duisekenov-2011",
+    "category_id": "janaozen-2011",
+    "full_name": "Атаберген Хасанович Дуйсекенов",
+    "headline": "Physical education teacher died during the Zhanaozen unrest",
+    "date": "2011-12-16",
+    "location": "Central square, Zhanaozen, Mangystau Region, Kazakhstan"
+  },
+  {
+    "id": "bazarbai-kenzhebaev-2011",
+    "category_id": "janaozen-2011",
+    "full_name": "Базарбай Кенжебаев",
+    "headline": "Zhanaozen detainee died after reporting beatings in police custody",
+    "date": "2011-12-16",
+    "location": "Near the maternity hospital and at the Main Police Department, Zhanaozen, Mangystau Region, Kazakhstan"
   }
 ]
