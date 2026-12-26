@@ -56,12 +56,28 @@
     "location": "Oimasha military training ground, Mangystau Region, Kazakhstan"
   },
   {
+    "id": "duman-mukhammedkarim-2024",
+    "category_id": "opposition",
+    "full_name": "Duman Mukhammedkarim",
+    "headline": "Journalist sentenced to seven years following interview with opposition figure",
+    "date": "2024-08-02",
+    "location": "Qonaev, Almaty Region, Kazakhstan"
+  },
+  {
     "id": "nurzhigit-abdilpatta-2024",
     "category_id": "army",
     "full_name": "Нұржігіт Әбділпатта",
     "headline": "Conscript struck by sergeant in Otar later hospitalized in a coma",
     "date": "2024-06-06",
     "location": "Military unit 30212, Otar village, Korday District, Zhambyl Region, Kazakhstan"
+  },
+  {
+    "id": "aidar-syzdykov-2024",
+    "category_id": "opposition",
+    "full_name": "Aidar Syzdykov",
+    "headline": "Opposition activist detained in Astana on drug trafficking allegations",
+    "date": "2024-05-16",
+    "location": "Astana, Kazakhstan"
   },
   {
     "id": "dosymzhan-salimzhan-2024",
