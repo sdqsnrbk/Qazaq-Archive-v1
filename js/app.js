@@ -6,6 +6,29 @@ const slug = s => typeof s === 'string' && /^[a-z0-9-]+$/.test(s);
 const categoryURL = key => 'category.html?id=' + encodeURIComponent(key);
 const count = n => n + (n === 1 ? ' record' : ' records');
 
+function setupTheme() {
+  let saved = null;
+  try { saved = localStorage.getItem('qazaq-archive-theme'); } catch {}
+  const initial = saved === 'light' ? 'light' : 'dark';
+  document.documentElement.dataset.theme = initial;
+  const button = document.querySelector('.theme-toggle');
+  if (!button) return;
+  function update(theme) {
+    document.documentElement.dataset.theme = theme;
+    const light = theme === 'light';
+    button.setAttribute('aria-pressed', String(light));
+    button.setAttribute('aria-label', 'Switch to ' + (light ? 'dark' : 'light') + ' mode');
+    button.innerHTML = light ? '◐ <span>Dark mode</span>' : '☼ <span>Light mode</span>';
+  }
+  update(initial);
+  button.addEventListener('click', () => {
+    const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('qazaq-archive-theme', next); } catch {}
+    update(next);
+  });
+}
+setupTheme();
+
 // All archive text is inserted as plain text.
 function el(tag, text, cls) {
   const node = document.createElement(tag);
