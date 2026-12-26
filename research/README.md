@@ -8,7 +8,7 @@ Use the same repository. Move only the research folder beside data. Leave starte
         README.md
       data/
         categories.json
-        records/          approved JSON only
+        records/          category subfolders, approved JSON only
         index.json        rebuilt automatically on approval
       scripts/
         build_index.py

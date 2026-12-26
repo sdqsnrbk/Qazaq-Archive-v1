@@ -76,7 +76,7 @@ def validate(r):
 
 
 def records(folder):
-    return [read(p) for p in sorted(folder.glob("*.json"))]
+    return [read(p) for p in sorted(folder.rglob("*.json"))]
 
 
 def identity(r):
@@ -212,7 +212,8 @@ def decide(action, key):
     else:
         validate(r)
         require(not duplicate(r, records(RECORDS)), "Already published or possible duplicate")
-        target = RECORDS / source.name
+        target = RECORDS / r["category_id"] / source.name
+        target.parent.mkdir(parents=True, exist_ok=True)
         write(target, r)
         try:
             subprocess.run([sys.executable, str(ROOT / "scripts/build_index.py")], check=True)
@@ -227,7 +228,7 @@ def repair():
     """Correct case-only category mismatches. Preserve originals outside Git."""
     ids = {c["id"] for c in read(ROOT / "data/categories.json")}
     changes = {}
-    for path in RECORDS.glob("*.json"):
+    for path in RECORDS.rglob("*.json"):
         row = read(path)
         current = row["category_id"]
         if current in ids:

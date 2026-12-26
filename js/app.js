@@ -191,8 +191,11 @@ async function start() {
   if (page !== 'index' && !slug(id)) return missing();
   try {
     if (page === 'person') {
-      const record = await readJSON('records/'+id);
-      return record.id === id ? person(record) : missing();
+      const rows = await readJSON('index');
+      const row = rows.find(item => item.id === id);
+      if (!row || !slug(row.category_id)) return missing();
+      const record = await readJSON('records/'+row.category_id+'/'+id);
+      return record.id === id && record.category_id === row.category_id ? person(record) : missing();
     }
     const [categories,rows] = await Promise.all(['categories','index'].map(readJSON));
     if (page === 'index') return home(categories,rows);

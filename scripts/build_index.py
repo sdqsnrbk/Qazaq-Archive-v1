@@ -25,7 +25,7 @@ def strings(obj, keys):
 def build():
     rows, seen = [], {}
     categories = {c["id"] for c in json.loads((DATA / "categories.json").read_text("utf8"))}
-    for path in sorted((DATA / "records").glob("*.json")):
+    for path in sorted((DATA / "records").rglob("*.json")):
         try:
             obj = json.loads(path.read_text("utf8"))
             strings(obj, FIELDS + ["summary"])
