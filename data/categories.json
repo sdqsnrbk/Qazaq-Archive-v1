@@ -16,5 +16,11 @@
     "title": "Army",
     "year": "Multiple years",
     "description": "Reports of abuse, injury and deaths during military service in Qazaqstan."
+  },
+  {
+    "id": "opposition",
+    "title": "Opposition",
+    "year": "Multiple years",
+    "description": "Individual records about opposition figures, activists, journalists and political movements facing documented state action in Qazaqstan."
   }
 ]
