@@ -136,6 +136,198 @@
     "location": "Almaty"
   },
   {
+    "id": "aset-abishev-2018",
+    "category_id": "opposition",
+    "full_name": "Aset Abishev",
+    "headline": "Almaty activist sentenced to four years for participation in banned opposition movement",
+    "date": "2018-11-30",
+    "location": "Almaly District Court, Almaty, Kazakhstan"
+  },
+  {
+    "id": "muratbek-argynbekov-2018",
+    "category_id": "opposition",
+    "full_name": "Muratbek Argynbekov",
+    "headline": "Akmol court sentences man over alleged online support for banned opposition movement",
+    "date": "2018-11-02",
+    "location": "Akmol, Akmola Region, Kazakhstan"
+  },
+  {
+    "id": "farit-ishmukhametov-2018",
+    "category_id": "opposition",
+    "full_name": "Farit Ishmukhametov",
+    "headline": "Semey activist sentenced over Facebook discussion of water supply and opposition politics",
+    "date": "2018-10-24",
+    "location": "Court No. 2, Semey, East Kazakhstan Region, Kazakhstan"
+  },
+  {
+    "id": "bakiza-khalelova-2018",
+    "category_id": "opposition",
+    "full_name": "Bakiza Khalelova",
+    "headline": "Uralsk court restricts activist's freedom and social media activity",
+    "date": "2018-09-26",
+    "location": "Uralsk City Criminal Court, Uralsk, West Kazakhstan Region, Kazakhstan"
+  },
+  {
+    "id": "muratbek-tunghyshbaev-2018",
+    "category_id": "opposition",
+    "full_name": "Muratbek Tunghyshbaev",
+    "headline": "Kyrgyz authorities extradite Kazakh opposition blogger to Kazakhstan",
+    "date": "2018-06-27",
+    "location": "Bishkek, Kyrgyzstan, to Almaty, Kazakhstan"
+  },
+  {
+    "id": "ardak-ashym-2018",
+    "category_id": "opposition",
+    "full_name": "Ardak Ashym",
+    "headline": "Shymkent activist detained in psychiatric facility over social media posts",
+    "date": "2018-03-31",
+    "location": "Shymkent, Kazakhstan"
+  },
+  {
+    "id": "zhanbolat-mamay-2017",
+    "category_id": "opposition",
+    "full_name": "Zhanbolat Mamay",
+    "headline": "Tribuna editor convicted of money laundering and barred from journalism",
+    "date": "2017-09-07",
+    "location": "Medeu District Court, Almaty, Kazakhstan"
+  },
+  {
+    "id": "amin-eleusinov-2017",
+    "category_id": "opposition",
+    "full_name": "Amin Eleusinov",
+    "headline": "Oil workers’ union chairman sentenced to two years in prison",
+    "date": "2017-05-16",
+    "location": "Court No. 2 of Almaty District, Astana, Kazakhstan"
+  },
+  {
+    "id": "nurbek-kushakbaev-2017",
+    "category_id": "opposition",
+    "full_name": "Nurbek Kushakbaev",
+    "headline": "Trade union activist sentenced to two and a half years over oil workers’ strike",
+    "date": "2017-04-07",
+    "location": "Court No. 2 of Almaty District, Astana, Kazakhstan"
+  },
+  {
+    "id": "maks-bokaev-2016",
+    "category_id": "opposition",
+    "full_name": "Maks Bokaev",
+    "headline": "Land reform activist Maks Bokaev sentenced to five years in prison",
+    "date": "2016-11-28",
+    "location": "Atyrau City Court No. 2, Atyrau, Kazakhstan"
+  },
+  {
+    "id": "talgat-ayan-2016",
+    "category_id": "opposition",
+    "full_name": "Talgat Ayan",
+    "headline": "Civic activist Talgat Ayan sentenced over land reform protests",
+    "date": "2016-11-28",
+    "location": "Atyrau City Court No. 2, Atyrau, Kazakhstan"
+  },
+  {
+    "id": "aset-matayev-2016",
+    "category_id": "opposition",
+    "full_name": "Aset Matayev",
+    "headline": "KazTAG director sentenced to five years before Supreme Court acquittal",
+    "date": "2016-10-03",
+    "location": "Yesil District Court No. 2, Astana, Kazakhstan"
+  },
+  {
+    "id": "seytkazy-matayev-2016",
+    "category_id": "opposition",
+    "full_name": "Seytkazy Matayev",
+    "headline": "Journalists' union chairman sentenced to six years and later acquitted",
+    "date": "2016-10-03",
+    "location": "Yesil District Court No. 2, Astana, Kazakhstan"
+  },
+  {
+    "id": "yaroslav-golyshkin-2015",
+    "category_id": "opposition",
+    "full_name": "Ярослав Голышкин",
+    "headline": "Pavlodar newspaper editor sentenced to eight years in an extortion case",
+    "date": "2015-10-30",
+    "location": "Pavlodar Interdistrict Criminal Court, Pavlodar, Kazakhstan"
+  },
+  {
+    "id": "serikzhan-mambetalin-2015",
+    "category_id": "opposition",
+    "full_name": "Serikzhan Mambetalin",
+    "headline": "Former opposition party leader detained over Facebook posts",
+    "date": "2015-10-12",
+    "location": "Almaty, Kazakhstan"
+  },
+  {
+    "id": "andrey-tsukanov-2014",
+    "category_id": "opposition",
+    "full_name": "Andrey Tsukanov",
+    "headline": "Journalist detained while filming an Almaty protest and subsequently sentenced to administrative arrest",
+    "date": "2014-07-07",
+    "location": "Abylai Khan Avenue and Tole Bi Street, Almaty, Kazakhstan"
+  },
+  {
+    "id": "zinaida-mukhortova-2014",
+    "category_id": "opposition",
+    "full_name": "Zinaida Mukhortova",
+    "headline": "Human rights lawyer involuntarily hospitalized again in Balkhash",
+    "date": "2014-07-02",
+    "location": "Balkhash, Karaganda Region, Kazakhstan"
+  },
+  {
+    "id": "muratbek-ketebaev-2013",
+    "category_id": "opposition",
+    "full_name": "Muratbek Ketebaev",
+    "headline": "Kazakh opposition activist detained in Poland following an international arrest request",
+    "date": "2013-06-12",
+    "location": "Lublin, Poland"
+  },
+  {
+    "id": "aleksandr-kharlamov-2013",
+    "category_id": "opposition",
+    "full_name": "Aleksandr Kharlamov",
+    "headline": "Journalist and anti-corruption activist detained over writings criticizing religion",
+    "date": "2013-03-14",
+    "location": "Ridder, East Kazakhstan Region, Kazakhstan"
+  },
+  {
+    "id": "akzhanat-aminov-2012",
+    "category_id": "opposition",
+    "full_name": "Akzhanat Aminov",
+    "headline": "Oil workers' activist receives suspended sentence in Zhanaozen-related prosecution",
+    "date": "2012-10-08",
+    "location": "Aktau, Mangystau Region, Kazakhstan"
+  },
+  {
+    "id": "serik-sapargali-2012",
+    "category_id": "opposition",
+    "full_name": "Serik Sapargali",
+    "headline": "Opposition activist receives suspended sentence in Aktau",
+    "date": "2012-10-08",
+    "location": "Aktau, Mangystau Region, Kazakhstan"
+  },
+  {
+    "id": "vladimir-kozlov-2012",
+    "category_id": "opposition",
+    "full_name": "Vladimir Kozlov",
+    "headline": "Opposition leader sentenced to seven and a half years in prison",
+    "date": "2012-10-08",
+    "location": "Aktau, Mangystau Region, Kazakhstan"
+  },
+  {
+    "id": "bolat-atabaev-2012",
+    "category_id": "opposition",
+    "full_name": "Bolat Atabaev",
+    "headline": "Theatre director and activist detained over support for striking oil workers",
+    "date": "2012-06-15",
+    "location": "Outside his home, Almaty, Kazakhstan"
+  },
+  {
+    "id": "lukpan-akhmedyarov-2012",
+    "category_id": "opposition",
+    "full_name": "Lukpan Akhmedyarov",
+    "headline": "Independent journalist and civic activist attacked outside his home",
+    "date": "2012-04-19",
+    "location": "Courtyard of his residential building, Uralsk, West Kazakhstan Region, Kazakhstan"
+  },
+  {
     "id": "atabergen-duisekenov-2011",
     "category_id": "janaozen-2011",
     "full_name": "Атаберген Хасанович Дуйсекенов",
@@ -150,5 +342,253 @@
     "headline": "Zhanaozen detainee died after reporting beatings in police custody",
     "date": "2011-12-16",
     "location": "Near the maternity hospital and at the Main Police Department, Zhanaozen, Mangystau Region, Kazakhstan"
+  },
+  {
+    "id": "arman-ozhaubaev-2011",
+    "category_id": "opposition",
+    "full_name": "Arman Ozhaubaev",
+    "headline": "Almaty activist receives five days of detention following labor solidarity picket",
+    "date": "2011-08-17",
+    "location": "Outside the Nur-Otan party offices, Almaty, Kazakhstan"
+  },
+  {
+    "id": "dmitry-tikhonov-2011",
+    "category_id": "opposition",
+    "full_name": "Dmitry Tikhonov",
+    "headline": "Activist detained for five days after Almaty protest supporting oil workers",
+    "date": "2011-08-17",
+    "location": "Outside the Nur-Otan party offices, Almaty, Kazakhstan"
+  },
+  {
+    "id": "zhanna-baitelova-2011",
+    "category_id": "opposition",
+    "full_name": "Zhanna Baitelova",
+    "headline": "Opposition activist detained in Almaty for protest supporting imprisoned labor lawyer",
+    "date": "2011-08-17",
+    "location": "Outside the Nur-Otan party offices, Almaty, Kazakhstan"
+  },
+  {
+    "id": "natalia-sokolova-2011",
+    "category_id": "opposition",
+    "full_name": "Natalia Sokolova",
+    "headline": "Aktau court sentences oil workers’ lawyer to six years in prison",
+    "date": "2011-08-08",
+    "location": "Aktau City Court, Aktau, Mangystau Region, Kazakhstan"
+  },
+  {
+    "id": "aidos-sadykov-2010",
+    "category_id": "opposition",
+    "full_name": "Aidos Sadykov",
+    "headline": "Aktobe opposition activist sentenced to two years on hooliganism charges",
+    "date": "2010-07-16",
+    "location": "Aktobe City Court No. 2, Aktobe, Kazakhstan"
+  },
+  {
+    "id": "yermek-narymbaev-2010",
+    "category_id": "opposition",
+    "full_name": "Yermek Narymbaev",
+    "headline": "Opposition activist sentenced to four years following May Day protest",
+    "date": "2010-06-23",
+    "location": "Almaty, Kazakhstan"
+  },
+  {
+    "id": "igor-larra-2010",
+    "category_id": "opposition",
+    "full_name": "Igor Larra",
+    "headline": "Independent journalist assaulted in Aktobe after covering oil workers’ strike",
+    "date": "2010-03-22",
+    "location": "Near his home, Aktobe, Kazakhstan"
+  },
+  {
+    "id": "andrei-sviridov-2009",
+    "category_id": "opposition",
+    "full_name": "Andrei Sviridov",
+    "headline": "Journalist detained over individual protest calling for a fair trial for Zhovtis",
+    "date": "2009-09-16",
+    "location": "Outside the Zangar commercial centre, Almaty, Kazakhstan"
+  },
+  {
+    "id": "evgeniy-zhovtis-2009",
+    "category_id": "opposition",
+    "full_name": "Evgeniy Zhovtis",
+    "headline": "Human rights defender sentenced to four years after fatal traffic accident",
+    "date": "2009-09-03",
+    "location": "Balkhash District Court, Bakanas, Almaty Region, Kazakhstan"
+  },
+  {
+    "id": "artyom-miusov-2008",
+    "category_id": "opposition",
+    "full_name": "Artyom Miusov",
+    "headline": "Opposition newspaper reporter attacked in Almaty's Ainabulak neighborhood",
+    "date": "2008-12-29",
+    "location": "Ainabulak microdistrict, Almaty, Kazakhstan"
+  },
+  {
+    "id": "ramazan-esergepov-2008",
+    "category_id": "opposition",
+    "full_name": "Ramazan Esergepov",
+    "headline": "Journalist reports attempted forced transfer following publication of security documents",
+    "date": "2008-12-01",
+    "location": "National Security Committee Investigative Department, Almaty, Kazakhstan"
+  },
+  {
+    "id": "aron-atabek-2007",
+    "category_id": "opposition",
+    "full_name": "Aron Atabek",
+    "headline": "Dissident poet Aron Atabek sentenced to 18 years in the Shanyrak case",
+    "date": "2007-10-05",
+    "location": "Almaty City Court, Almaty, Kazakhstan"
+  },
+  {
+    "id": "qurmanghazy-otegenov-2007",
+    "category_id": "opposition",
+    "full_name": "Qurmanghazy Otegenov",
+    "headline": "Shanyrak activist Qurmanghazy Otegenov sentenced to 16 years",
+    "date": "2007-10-05",
+    "location": "Almaty City Court, Almaty, Kazakhstan"
+  },
+  {
+    "id": "rustem-tuyakov-2007",
+    "category_id": "opposition",
+    "full_name": "Рустем Туяков",
+    "headline": "Shanyrak activist Rustem Tuyakov sentenced to 14 years",
+    "date": "2007-10-05",
+    "location": "Almaty City Court, Almaty, Kazakhstan"
+  },
+  {
+    "id": "yerganat-taranshiyev-2007",
+    "category_id": "opposition",
+    "full_name": "Ерганат Тараншиев",
+    "headline": "Shanyrak activist Yerganat Taranshiyev sentenced to 15 years",
+    "date": "2007-10-05",
+    "location": "Almaty City Court, Almaty, Kazakhstan"
+  },
+  {
+    "id": "altynbek-sarsenbaev-2006",
+    "category_id": "opposition",
+    "full_name": "Altynbek Sarsenbaev",
+    "headline": "Opposition politician abducted in Almaty and subsequently found dead",
+    "date": "2006-02-11",
+    "location": "Almaty, Kazakhstan"
+  },
+  {
+    "id": "zamanbek-nurkadilov-2005",
+    "category_id": "opposition",
+    "full_name": "Zamanbek Nurkadilov",
+    "headline": "Opposition politician found dead at his Almaty home",
+    "date": "2005-11-12",
+    "location": "Nurkadilov's home, Almaty, Kazakhstan"
+  },
+  {
+    "id": "zharmakhan-tuyakbai-2005",
+    "category_id": "opposition",
+    "full_name": "Zharmakhan Tuyakbai",
+    "headline": "Opposition presidential candidate threatened during attack on Shymkent meeting",
+    "date": "2005-05-02",
+    "location": "For a Just Kazakhstan opposition meeting, Shymkent, Kazakhstan"
+  },
+  {
+    "id": "askhat-sharipzhanov-2004",
+    "category_id": "opposition",
+    "full_name": "Askhat Sharipzhanov",
+    "headline": "Opposition journalist fatally injured in Almaty traffic collision",
+    "date": "2004-07-16",
+    "location": "Near the intersection of Abay Avenue and Auezov Street, Almaty, Kazakhstan"
+  },
+  {
+    "id": "genadiy-benditskiy-2004",
+    "category_id": "opposition",
+    "full_name": "Genadiy Benditskiy",
+    "headline": "Almaty court acquits investigative journalist of criminal libel",
+    "date": "2004-03-17",
+    "location": "Zhetysu District Court, Almaty, Kazakhstan"
+  },
+  {
+    "id": "andrei-doronin-2003",
+    "category_id": "opposition",
+    "full_name": "Andrei Doronin",
+    "headline": "Independent journalist assaulted and threatened over reporting in Almaty",
+    "date": "2003-10-03",
+    "location": "Near his apartment building, Almaty, Kazakhstan"
+  },
+  {
+    "id": "maksim-erokhin-2003",
+    "category_id": "opposition",
+    "full_name": "Maksim Erokhin",
+    "headline": "Opposition newspaper editor assaulted outside his home in Shymkent",
+    "date": "2003-04-16",
+    "location": "Outside his apartment building, central Shymkent, South Kazakhstan Region, Kazakhstan"
+  },
+  {
+    "id": "sergei-duvanov-2002",
+    "category_id": "opposition",
+    "full_name": "Sergei Duvanov",
+    "headline": "Independent journalist Sergei Duvanov attacked at his apartment building in Almaty",
+    "date": "2002-08-28",
+    "location": "Stairwell of Sergei Duvanov's apartment building, Almaty, Kazakhstan"
+  },
+  {
+    "id": "galymzhan-zhakiyanov-2002",
+    "category_id": "opposition",
+    "full_name": "Galymzhan Zhakiyanov",
+    "headline": "Pavlodar court sentences opposition leader Galymzhan Zhakiyanov to seven years in prison",
+    "date": "2002-08-02",
+    "location": "Pavlodar City Court, Pavlodar, Kazakhstan"
+  },
+  {
+    "id": "mukhtar-ablyazov-2002",
+    "category_id": "opposition",
+    "full_name": "Mukhtar Ablyazov",
+    "headline": "Supreme Court sentences opposition co-founder Mukhtar Ablyazov to six years in prison",
+    "date": "2002-07-18",
+    "location": "Supreme Court of Kazakhstan, Astana, Kazakhstan"
+  },
+  {
+    "id": "ermurat-bapi-2001",
+    "category_id": "opposition",
+    "full_name": "Ermurat Bapi",
+    "headline": "Opposition newspaper editor sentenced to one year in prison over articles about the president",
+    "date": "2001-04-03",
+    "location": "Zhetisu District Court, Almaty, Kazakhstan"
+  },
+  {
+    "id": "karishal-asanov-2001",
+    "category_id": "opposition",
+    "full_name": "Karishal Asanov",
+    "headline": "Dissident historian acquitted in criminal case over criticism of President Nazarbayev",
+    "date": "2001-04-03",
+    "location": "Zhetisu District Court, Almaty, Kazakhstan"
+  },
+  {
+    "id": "lira-bayseitova-2000",
+    "category_id": "opposition",
+    "full_name": "Lira Bayseitova",
+    "headline": "Opposition journalist attacked outside her apartment",
+    "date": "2000-09-15",
+    "location": "Corridor of Bayseitova's apartment building, Kazakhstan"
+  },
+  {
+    "id": "akezhan-kazhegeldin-2000",
+    "category_id": "opposition",
+    "full_name": "Akezhan Kazhegeldin",
+    "headline": "Kazakh opposition leader detained at Rome airport and released two days later",
+    "date": "2000-07-12",
+    "location": "Leonardo da Vinci Airport, Fiumicino, Italy"
+  },
+  {
+    "id": "pyotr-afanasenko-2000",
+    "category_id": "opposition",
+    "full_name": "Pyotr Afanasenko",
+    "headline": "Opposition party member sentenced to three and a half years on weapons charges",
+    "date": "2000-04-24",
+    "location": "Almaty, Kazakhstan"
+  },
+  {
+    "id": "satzhan-ibrayev-2000",
+    "category_id": "opposition",
+    "full_name": "Satzhan Ibrayev",
+    "headline": "Former opposition leader's bodyguard convicted of a weapons offense",
+    "date": "2000-04-24",
+    "location": "Almaty, Kazakhstan"
   }
 ]
